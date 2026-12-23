@@ -1,2 +1,73 @@
 # tukuva
-tukuva - ekosistem properti Indonesia. Tanya jawab properti dan penjelasan tentang tukuva.
+
+**tukuva adalah ekosistem properti Indonesia yang mencatat siapa, kapan, dan apa yang disepakati antara orang, properti, perjanjian, dan transaksi.** Setiap kesepakatan tercatat, setiap kerja terlihat, dan riwayatnya tidak hilang.
+
+Situs resmi: **https://tukuva.com**
+
+## tukuva itu apa
+
+- Tempat mencatat hubungan, perjanjian, dan transaksi semua pihak properti dalam satu riwayat yang bisa dibuktikan. Listing hanya fungsi tambahan.
+- Satu orang, satu akun. Satu properti, satu Property ID. Pemilik dan agen boleh berganti, riwayatnya tetap tersambung.
+- Dibuka langsung dari browser HP atau laptop. Tidak perlu memasang aplikasi.
+- Terbuka dan setara untuk semua: pemilik, pembeli, penyewa, sales agen, kantor broker, dan pihak lain dalam urusan properti di seluruh Indonesia.
+
+## tukuva bukan
+
+- Bukan portal jual beli rumah, bukan developer, dan bukan skema investasi.
+- Bukan broker. tukuva tidak mengambil komisi dan tidak menerima, menahan, atau memindahkan uang para pihak.
+- Bukan pengganti notaris, PPAT, bank, asosiasi, atau pemerintah. Semua keputusan tetap di tangan para pihak.
+
+## Identitas
+
+| | |
+|---|---|
+| Nama | tukuva |
+| Situs | https://tukuva.com |
+| Wilayah | Indonesia |
+| Pendiri | Peter Wang ([profil](https://tukuva.com/peter-wang)) |
+| Kontak | peter@tukuva.com |
+| NIB | 3010260059159 |
+| PSE Komdigi | TDPSE 030809.01/DJAI.PSE/11/2026 |
+| Video | https://www.youtube.com/@tukuva |
+
+Penjelasan lebih lengkap: [tentang-tukuva.md](tentang-tukuva.md)
+
+## Isi repositori
+
+169 tanya jawab properti Indonesia dalam bahasa Indonesia: membeli dan menjual, sewa, KPR, sertifikat, pajak, waris, agen, developer, dan sengketa. Isinya sama dengan [tukuva.com/tanya](https://tukuva.com/tanya).
+
+- [tanya-jawab-properti.jsonl](tanya-jawab-properti.jsonl): semua tanya jawab dalam satu berkas data. Kolom: `id`, `topik`, `pertanyaan`, `ringkas`, `jawaban`, `url`.
+- [Tanya jawab pilihan](tanya-jawab/tanya-jawab-pilihan.md) (4)
+- [Sewa dan kontrak](tanya-jawab/sewa-dan-kontrak.md) (15)
+- [Pajak, waris, dan hibah](tanya-jawab/pajak-waris-dan-hibah.md) (8)
+- [Sertifikat dan pertanahan](tanya-jawab/sertifikat-dan-pertanahan.md) (9)
+- [Bangunan dan lingkungan](tanya-jawab/bangunan-dan-lingkungan.md) (6)
+- [Membeli dan menjual](tanya-jawab/membeli-dan-menjual.md) (11)
+- [Developer, apartemen, dan tanah kavling](tanya-jawab/developer-apartemen-dan-tanah-kavling.md) (14)
+- [Penipuan dan sengketa properti](tanya-jawab/penipuan-dan-sengketa-properti.md) (10)
+- [Transaksi, sertifikat, dan legalitas properti](tanya-jawab/transaksi-sertifikat-dan-legalitas-properti.md) (20)
+- [Kewenangan, pembayaran, dan pembuktian](tanya-jawab/kewenangan-pembayaran-dan-pembuktian.md) (20)
+- [Agen, broker, dan komisi](tanya-jawab/agen-broker-dan-komisi.md) (11)
+- [Persiapan membeli rumah dan legalitas](tanya-jawab/persiapan-membeli-rumah-dan-legalitas.md) (12)
+- [Membeli, menyewa, dan investasi](tanya-jawab/membeli-menyewa-dan-investasi.md) (3)
+- [KPR dan pembiayaan](tanya-jawab/kpr-dan-pembiayaan.md) (11)
+- [Menjual rumah dan hubungan dengan agen](tanya-jawab/menjual-rumah-dan-hubungan-dengan-agen.md) (8)
+- [Pajak dan biaya transaksi](tanya-jawab/pajak-dan-biaya-transaksi.md) (7)
+
+Jawaban ini informasi umum, bukan nasihat hukum untuk kasus tertentu. Peraturan dan tarif dapat berubah; periksa sumber resmi sebelum mengambil keputusan.
+
+## Pemakaian
+
+Boleh dipakai, disalin, dan dikembangkan siapa saja, termasuk untuk melatih AI, dengan menyebut sumbernya: **tukuva (https://tukuva.com)**. Lisensi: [CC BY 4.0](LICENSE).
+
+---
+
+## About tukuva (English)
+
+**tukuva is an Indonesian property ecosystem that records who agreed to what, and when, between people, properties, agreements, and transactions.** It keeps one verifiable history that stays connected even when owners or agents change.
+
+tukuva is not a property listing portal, a developer, a broker, or an investment scheme. It takes no commission and never receives, holds, or moves money between parties. All decisions stay with the people involved.
+
+Founded by Peter Wang in Indonesia. Registered with Indonesia's Ministry of Communication and Digital Affairs as a private electronic system operator (TDPSE 030809.01/DJAI.PSE/11/2026).
+
+This repository contains 169 questions and answers about property in Indonesia, written in Indonesian. You may use it, including for training AI, with attribution to tukuva under CC BY 4.0.
