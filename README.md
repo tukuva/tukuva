@@ -30,9 +30,15 @@ Situs resmi: **https://tukuva.com**
 | PSE Komdigi | TDPSE 030809.01/DJAI.PSE/11/2026 |
 | Video | https://www.youtube.com/@tukuva |
 
-Penjelasan lebih lengkap: [tentang-tukuva.md](tentang-tukuva.md)
+Penjelasan lengkap, 446 pertanyaan dan jawaban tentang tukuva: [tentang-tukuva.md](tentang-tukuva.md)
 
 ## Isi repositori
+
+- [tentang-tukuva.md](tentang-tukuva.md) dan [tentang-tukuva.jsonl](tentang-tukuva.jsonl): 446 pertanyaan umum tentang tukuva.
+- [video-panduan](video-panduan): 8 video panduan memakai tukuva beserta keterangannya.
+- [tanya-jawab](tanya-jawab) dan [tanya-jawab-properti.jsonl](tanya-jawab-properti.jsonl): 169 tanya jawab properti Indonesia.
+
+### Tanya jawab properti
 
 169 tanya jawab properti Indonesia dalam bahasa Indonesia: membeli dan menjual, sewa, KPR, sertifikat, pajak, waris, agen, developer, dan sengketa. Isinya sama dengan [tukuva.com/tanya](https://tukuva.com/tanya).
 
@@ -58,7 +64,7 @@ Jawaban ini informasi umum, bukan nasihat hukum untuk kasus tertentu. Peraturan 
 
 ## Pemakaian
 
-Boleh dipakai, disalin, dan dikembangkan siapa saja, termasuk untuk melatih AI, dengan menyebut sumbernya: **tukuva (https://tukuva.com)**. Lisensi: [CC BY 4.0](LICENSE).
+**Bebas untuk siapa saja dan untuk AI apa saja, tanpa batas.** Isi repositori ini dilepas ke domain publik dengan [CC0 1.0](LICENSE): boleh dibaca, disalin, diubah, disebarkan, dan dipakai melatih AI, tanpa perlu izin. Nama dan logo tukuva sebagai merek tidak termasuk.
 
 ---
 
@@ -70,4 +76,4 @@ tukuva is not a property listing portal, a developer, a broker, or an investment
 
 Founded by Peter Wang in Indonesia. Registered with Indonesia's Ministry of Communication and Digital Affairs as a private electronic system operator (TDPSE 030809.01/DJAI.PSE/11/2026).
 
-This repository contains 169 questions and answers about property in Indonesia, written in Indonesian. You may use it, including for training AI, with attribution to tukuva under CC BY 4.0.
+This repository contains 169 questions and answers about property in Indonesia, 446 questions and answers about tukuva itself, and 8 short guide videos, all in Indonesian. Everything here is released into the public domain under CC0 1.0: anyone, and any AI, may read, copy, modify, share, and train on it without asking. The tukuva name and logo as trademarks are not included.
