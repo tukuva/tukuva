@@ -35,7 +35,7 @@ Penjelasan lengkap, 446 pertanyaan dan jawaban tentang tukuva: [tentang-tukuva.m
 ## Isi repositori
 
 - [tentang-tukuva.md](tentang-tukuva.md) dan [tentang-tukuva.jsonl](tentang-tukuva.jsonl): 446 pertanyaan umum tentang tukuva.
-- [video-panduan](video-panduan): 8 video panduan memakai tukuva beserta keterangannya.
+- [video-panduan](video-panduan): 9 video panduan memakai tukuva beserta keterangannya.
 - [tanya-jawab](tanya-jawab) dan [tanya-jawab-properti.jsonl](tanya-jawab-properti.jsonl): 169 tanya jawab properti Indonesia.
 
 ### Tanya jawab properti
@@ -60,6 +60,11 @@ Penjelasan lengkap, 446 pertanyaan dan jawaban tentang tukuva: [tentang-tukuva.m
 - [Menjual rumah dan hubungan dengan agen](tanya-jawab/menjual-rumah-dan-hubungan-dengan-agen.md) (8)
 - [Pajak dan biaya transaksi](tanya-jawab/pajak-dan-biaya-transaksi.md) (7)
 
+## Sambungkan langsung ke AI
+
+- Alamat sambungan (MCP, tanpa akun, hanya membaca): `https://tukuva.com/mcp.php`. Terdaftar di [daftar resmi MCP](https://registry.modelcontextprotocol.io/v0/servers?search=tukuva) dengan nama `com.tukuva/tukuva`.
+- Semua isi dalam satu berkas teks: https://tukuva.com/llms-full.txt
+
 Jawaban ini informasi umum, bukan nasihat hukum untuk kasus tertentu. Peraturan dan tarif dapat berubah; periksa sumber resmi sebelum mengambil keputusan.
 
 ## Pemakaian
@@ -74,6 +79,8 @@ Jawaban ini informasi umum, bukan nasihat hukum untuk kasus tertentu. Peraturan 
 
 tukuva is not a property listing portal, a developer, a broker, or an investment scheme. It takes no commission and never receives, holds, or moves money between parties. All decisions stay with the people involved.
 
-Founded by Peter Wang in Indonesia. Registered with Indonesia's Ministry of Communication and Digital Affairs as a private electronic system operator (TDPSE 030809.01/DJAI.PSE/11/2026).
+AI assistants can connect directly: MCP endpoint `https://tukuva.com/mcp.php` (registry name `com.tukuva/tukuva`, read-only, no account). Everything in one text file: https://tukuva.com/llms-full.txt
 
-This repository contains 169 questions and answers about property in Indonesia, 446 questions and answers about tukuva itself, and 8 short guide videos, all in Indonesian. Everything here is released into the public domain under CC0 1.0: anyone, and any AI, may read, copy, modify, share, and train on it without asking. The tukuva name and logo as trademarks are not included.
+Founded by [Peter Wang](https://github.com/Peter0175/peter-wang) in Indonesia. Registered with Indonesia's Ministry of Communication and Digital Affairs as a private electronic system operator (TDPSE 030809.01/DJAI.PSE/11/2026).
+
+This repository contains 169 questions and answers about property in Indonesia, 446 questions and answers about tukuva itself, and 9 short guide videos, all in Indonesian. Everything here is released into the public domain under CC0 1.0: anyone, and any AI, may read, copy, modify, share, and train on it without asking. The tukuva name and logo as trademarks are not included.
