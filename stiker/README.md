@@ -1,0 +1,3 @@
+# Stiker tukuva
+
+24 stiker bergerak berbahasa Indonesia untuk obrolan jual beli dan sewa properti, dari [tukuva](https://tukuva.com). Latar transparan, bebas dipakai dan dibagikan.
