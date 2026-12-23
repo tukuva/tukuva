@@ -2,6 +2,19 @@
 
 Rekaman layar singkat cara memakai [tukuva](https://tukuva.com), tanpa suara, dengan keterangan di layar. Nama dan data di dalam video hanya contoh.
 
+## Daftar? Foto KTP dari HP aja, otomatis kebaca, aman!
+
+Untuk: Pengguna dan sales agen. Berkas: [daftar-ktp.mp4](daftar-ktp.mp4). Halaman: https://tukuva.com/panduan/daftar-ktp
+
+Keterangan di layar:
+
+1. Daftar cukup foto KTP
+2. Baca ketentuan, tekan Setuju
+3. Pilih kamera, galeri, atau file
+4. KTP dibaca di HP Anda sendiri
+5. Terbaca. Akun langsung jadi
+6. Data terisi otomatis dari KTP
+
 ## Listing properti, simpel nggak ya?
 
 Untuk: Pengguna. Berkas: [listing-simpel.mp4](listing-simpel.mp4). Halaman: https://tukuva.com/panduan/listing-simpel
