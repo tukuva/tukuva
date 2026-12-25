@@ -1,6 +1,6 @@
 # Video tanya jawab properti
 
-Sepuluh video pendek berbahasa Indonesia dari [tukuva](https://www.tukuva.com), Ekosistem Properti Indonesia. Orang dan suara di dalam video dibuat dengan AI, musiknya dibuat sendiri. Izin CC0: boleh dipakai, dipotong, dan diunggah ulang siapa saja.
+Sebelas video pendek berbahasa Indonesia dari [tukuva](https://www.tukuva.com), Ekosistem Properti Indonesia. Orang dan suara di dalam video dibuat dengan AI, musiknya dibuat sendiri. Izin CC0: boleh dipakai, dipotong, dan diunggah ulang siapa saja.
 
 Saluran resmi: https://www.youtube.com/@tukuva
 
@@ -41,6 +41,12 @@ Berkas: [sertifikat-dititip-ke-agen.mp4](sertifikat-dititip-ke-agen.mp4). YouTub
 Ketiganya sama-sama uang yang dibayar pembeli sebelum pelunasan, tetapi maksudnya sering berbeda.
 
 Berkas: [beda-booking-fee-tanda-jadi-dp.mp4](beda-booking-fee-tanda-jadi-dp.mp4). YouTube: https://youtu.be/LPq1kR8EbS4. Jawaban lengkap: https://tukuva.com/tanya/beda-booking-fee-tanda-jadi-dp
+
+### Bagaimana cara cek keaslian sertifikat rumah?
+
+Sertifikat yang terlihat asli belum tentu datanya sesuai dengan catatan resmi. Minta sertifikat asli, lalu periksa melalui PPAT.
+
+Berkas: [cek-keaslian-sertifikat.mp4](cek-keaslian-sertifikat.mp4). YouTube: https://youtu.be/9iDXEJymkDQ. Jawaban lengkap: https://tukuva.com/tanya/cek-keaslian-sertifikat
 
 ## Tentang kerja sales properti
 
