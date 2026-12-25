@@ -1,4 +1,4 @@
-# 71 stiker bergerak keluarga puzzle
+# 137 stiker bergerak keluarga puzzle
 
 Stiker WhatsApp bergerak berbahasa Indonesia: percakapan sehari-hari, hari besar (Lebaran, Imlek, Natal, Nyepi, Waisak, 17 Agustus), ulang tahun, pernikahan, kelahiran, dan urusan rumah seperti "Nego tipis!", "DP dulu bos!", dan "Dapat kunci!".
 
