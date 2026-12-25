@@ -1,6 +1,6 @@
 # Video tanya jawab properti
 
-Sembilan video pendek berbahasa Indonesia dari [tukuva](https://www.tukuva.com), Ekosistem Properti Indonesia. Orang dan suara di dalam video dibuat dengan AI, musiknya dibuat sendiri. Izin CC0: boleh dipakai, dipotong, dan diunggah ulang siapa saja.
+Sepuluh video pendek berbahasa Indonesia dari [tukuva](https://www.tukuva.com), Ekosistem Properti Indonesia. Orang dan suara di dalam video dibuat dengan AI, musiknya dibuat sendiri. Izin CC0: boleh dipakai, dipotong, dan diunggah ulang siapa saja.
 
 Saluran resmi: https://www.youtube.com/@tukuva
 
@@ -35,6 +35,12 @@ Berkas: [aman-membeli-rumah-inden.mp4](aman-membeli-rumah-inden.mp4). YouTube: h
 Sebaiknya jangan menyerahkan sertifikat asli kepada agen hanya untuk keperluan pemasaran.
 
 Berkas: [sertifikat-dititip-ke-agen.mp4](sertifikat-dititip-ke-agen.mp4). YouTube: https://youtu.be/6kQdTdDsGMw. Jawaban lengkap: https://tukuva.com/tanya/sertifikat-asli-dititipkan-agen
+
+### Apa bedanya booking fee, tanda jadi, dan DP?
+
+Ketiganya sama-sama uang yang dibayar pembeli sebelum pelunasan, tetapi maksudnya sering berbeda.
+
+Berkas: [beda-booking-fee-tanda-jadi-dp.mp4](beda-booking-fee-tanda-jadi-dp.mp4). YouTube: https://youtu.be/LPq1kR8EbS4. Jawaban lengkap: https://tukuva.com/tanya/beda-booking-fee-tanda-jadi-dp
 
 ## Tentang kerja sales properti
 
