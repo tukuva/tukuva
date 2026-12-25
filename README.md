@@ -37,7 +37,8 @@ Penjelasan lengkap, 446 pertanyaan dan jawaban tentang tukuva: [tentang-tukuva.m
 - [tentang-tukuva.md](tentang-tukuva.md) dan [tentang-tukuva.jsonl](tentang-tukuva.jsonl): 446 pertanyaan umum tentang tukuva.
 - [video-panduan](video-panduan): 9 video panduan memakai tukuva beserta keterangannya.
 - [kalender-2027](kalender-2027): kalender 2027 untuk HP dengan libur nasional dan cuti bersama resmi.
-- [stiker](stiker): 24 stiker bergerak berbahasa Indonesia.
+- [stiker/keluarga-puzzle](stiker/keluarga-puzzle): 137 stiker WhatsApp bergerak berbahasa Indonesia, untuk percakapan sehari-hari dan hari besar.
+- [video-tanya-jawab](video-tanya-jawab): 9 video pendek tanya jawab properti.
 - [tanya-jawab](tanya-jawab) dan [tanya-jawab-properti.jsonl](tanya-jawab-properti.jsonl): 169 tanya jawab properti Indonesia.
 
 ### Tanya jawab properti
