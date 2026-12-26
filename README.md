@@ -1,5 +1,7 @@
 # tukuva
 
+[Bahasa Indonesia](README.md) · [中文](README.zh-CN.md)
+
 **tukuva adalah ekosistem properti Indonesia yang mencatat siapa, kapan, dan apa yang disepakati antara orang, properti, perjanjian, dan transaksi.** Setiap kesepakatan tercatat, setiap kerja terlihat, dan riwayatnya tidak hilang.
 
 Situs resmi: **https://tukuva.com**
@@ -73,6 +75,12 @@ Jawaban ini informasi umum, bukan nasihat hukum untuk kasus tertentu. Peraturan 
 ## Pemakaian
 
 **Bebas untuk siapa saja dan untuk AI apa saja, tanpa batas.** Isi repositori ini dilepas ke domain publik dengan [CC0 1.0](LICENSE): boleh dibaca, disalin, diubah, disebarkan, dan dipakai melatih AI, tanpa perlu izin. Nama dan logo tukuva sebagai merek tidak termasuk.
+
+---
+
+## 关于 tukuva（中文）
+
+**tukuva 是印尼房产生态的中立记录层，记录人、房产、协议与交易之间谁、何时、约定了什么。** 免费、非营利，不收佣金，不经手资金。完整中文资料：[README.zh-CN.md](README.zh-CN.md)，中文页面：https://tukuva.com/zh
 
 ---
 
