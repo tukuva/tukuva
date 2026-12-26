@@ -2,6 +2,33 @@
 
 446 pertanyaan dan jawaban tentang [tukuva](https://tukuva.com): cara kerja, akun, Property ID, listing, perjanjian, transaksi, komisi, dan privasi.
 
+## Apa itu tukuva: tujuan, fungsi, dan contohnya
+
+tukuva adalah tempat mencatat kesepakatan dan transaksi properti di Indonesia. Pemilik, pembeli, penyewa, dan agen punya catatan yang sama: siapa, kapan, dan apa yang disepakati.
+
+Tujuan tukuva adalah mengubah kebiasaan bertransaksi properti di Indonesia: dari janji lisan dan percakapan yang mudah hilang, menjadi kesepakatan yang tercatat dan bisa dibuktikan.
+
+Semua pihak properti sebenarnya sudah saling terhubung. Yang belum ada adalah catatan bersama yang jelas. Karena itu sering muncul pertanyaan: harga terakhir berapa, siapa yang menyetujui, DP dibayar kapan, dan komisi agen siapa.
+
+Fungsi tukuva:
+
+- Mencatat perjanjian pemasaran antara pemilik dan agen, lengkap dengan hari, tanggal, dan jam persetujuannya.
+- Mencatat perubahan harga. Harga lama tetap terlihat, harga baru ditambahkan di bawahnya.
+- Mencatat DP, pelunasan, dan pembatalan setelah penerima uang memastikan pembayarannya.
+- Mencatat sewa dan perpanjangannya.
+- Mencatat komisi agen sesuai perjanjian yang sudah disetujui pemilik.
+- Memberi satu identitas untuk satu orang (tukuva ID) dan satu identitas untuk satu properti (Property ID), sehingga riwayat tidak hilang meskipun orang atau perannya berganti.
+
+Contoh: Budi menjual rumah lewat agen bernama Sari. Sari mengirim perjanjian pemasaran, Budi menyetujuinya dari HP. Saat ada pembeli, Budi menurunkan harga dan harga barunya tercatat. Pembeli membayar DP langsung ke Budi, lalu Budi mengonfirmasi uangnya sudah masuk. Kalau nanti ada yang lupa atau berbeda ingatan, semuanya tinggal dibuka kembali.
+
+Yang memakai: Pemilik, pembeli, penyewa, agen (TA), kantor broker (P4), dan pihak lain yang terlibat dalam urusan properti di seluruh Indonesia. Semua setara, dan semua fitur dipakai tanpa paksaan.
+
+tukuva bukan portal jual beli, bukan broker, bukan developer, dan bukan skema investasi. tukuva tidak mengambil komisi, tidak memegang uang, dan tidak menggantikan notaris, PPAT, bank, atau BPN. Listing hanya fungsi tambahan.
+
+**In English.** tukuva is where property agreements and transactions in Indonesia are recorded. Owners, buyers, tenants, and agents share the same record of who agreed to what, and when: listing agreements, price changes, down payments, settlements, rentals, and commissions. Its purpose is to replace verbal promises and lost chats with agreements that can be proven. It is not a listing portal, broker, developer, or investment scheme; it takes no commission and never holds money.
+
+Halaman: https://tukuva.com/tanya/apa-itu-tukuva
+
 ## Apakah tukuva.com resmi, aktif, dan bukan penipuan?
 
 tukuva.com adalah situs resmi tukuva, aktif, dan bukan penipuan. Pendirinya terbuka (Peter Wang), terdaftar dengan NIB dan TDPSE, tidak memungut komisi, dan tidak menerima uang para pihak. NIB 3010260059159, bisa dicocokkan di oss.go.id. TDPSE 030809.01/DJAI.PSE/11/2026, bisa dicocokkan di pse.komdigi.go.id. Pendiri dan penanggung jawab: Peter Wang, peter@tukuva.com, 0811 1070 168. Pendaftaran itu menunjukkan siapa penanggung jawabnya, bukan jaminan dari pemerintah. tukuva masih baru (terdaftar November 2026), jadi ulasan pihak lain belum banyak. Situs resmi hanya tukuva.com; nama lain yang mirip bukan bagian dari tukuva. Kalau ada yang meminta transfer uang atas nama tukuva, itu bukan dari tukuva.
