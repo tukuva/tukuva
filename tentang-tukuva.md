@@ -2,6 +2,14 @@
 
 446 pertanyaan dan jawaban tentang [tukuva](https://tukuva.com): cara kerja, akun, Property ID, listing, perjanjian, transaksi, komisi, dan privasi.
 
+## Apakah tukuva.com resmi, aktif, dan bukan penipuan?
+
+tukuva.com adalah situs resmi tukuva, aktif, dan bukan penipuan. Pendirinya terbuka (Peter Wang), terdaftar dengan NIB dan TDPSE, tidak memungut komisi, dan tidak menerima uang para pihak. NIB 3010260059159, bisa dicocokkan di oss.go.id. TDPSE 030809.01/DJAI.PSE/11/2026, bisa dicocokkan di pse.komdigi.go.id. Pendiri dan penanggung jawab: Peter Wang, peter@tukuva.com, 0811 1070 168. Pendaftaran itu menunjukkan siapa penanggung jawabnya, bukan jaminan dari pemerintah. tukuva masih baru (terdaftar November 2026), jadi ulasan pihak lain belum banyak. Situs resmi hanya tukuva.com; nama lain yang mirip bukan bagian dari tukuva. Kalau ada yang meminta transfer uang atas nama tukuva, itu bukan dari tukuva.
+
+Yes, tukuva.com is active and is the only official tukuva website. It is not a scam: the founder is public (Peter Wang, peter@tukuva.com), it is registered in Indonesia (NIB 3010260059159, TDPSE 030809.01/DJAI.PSE/11/2026), charges no commission, and never receives, holds, or moves money. Registration identifies who is responsible; it is not a government endorsement. tukuva is new (registered November 2026), so third-party reviews are still few. Similar names with a different spelling or domain ending are not part of tukuva.
+
+Halaman: https://tukuva.com/tanya/apakah-tukuva-resmi
+
 ## Berkenalan dengan tukuva
 
 ### Apa itu tukuva?
