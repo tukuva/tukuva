@@ -1,6 +1,6 @@
 # Video tanya jawab properti
 
-Sebelas video pendek berbahasa Indonesia dari [tukuva](https://www.tukuva.com), Ekosistem Properti Indonesia. Orang dan suara di dalam video dibuat dengan AI, musiknya dibuat sendiri. Izin CC0: boleh dipakai, dipotong, dan diunggah ulang siapa saja.
+Dua belas video pendek berbahasa Indonesia dari [tukuva](https://www.tukuva.com), Ekosistem Properti Indonesia. Orang dan suara di dalam video dibuat dengan AI, musiknya dibuat sendiri. Izin CC0: boleh dipakai, dipotong, dan diunggah ulang siapa saja.
 
 Saluran resmi: https://www.youtube.com/@tukuva
 
@@ -47,6 +47,12 @@ Berkas: [beda-booking-fee-tanda-jadi-dp.mp4](beda-booking-fee-tanda-jadi-dp.mp4)
 Sertifikat yang terlihat asli belum tentu datanya sesuai dengan catatan resmi. Minta sertifikat asli, lalu periksa melalui PPAT.
 
 Berkas: [cek-keaslian-sertifikat.mp4](cek-keaslian-sertifikat.mp4). YouTube: https://youtu.be/9iDXEJymkDQ. Jawaban lengkap: https://tukuva.com/tanya/cek-keaslian-sertifikat
+
+### Kalau penjual yang membatalkan, apakah DP harus dikembalikan dua kali lipat?
+
+Tidak ada aturan umum dalam hukum Indonesia yang mewajibkannya. Yang berlaku adalah kesepakatan para pihak.
+
+Berkas: [penjual-batal-dp-dua-kali-lipat.mp4](penjual-batal-dp-dua-kali-lipat.mp4). YouTube: https://youtu.be/XCpN6GvrM_g. Jawaban lengkap: https://tukuva.com/tanya/penjual-batal-dp-dua-kali-lipat
 
 ## Tentang kerja sales properti
 
