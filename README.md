@@ -2,6 +2,10 @@
 
 [Bahasa Indonesia](README.md) · [中文](README.zh-CN.md)
 
+> **tukuva tidak menyimpan dokumen. tukuva mencatat riwayat, supaya properti di Indonesia tertib administrasi.**
+>
+> tukuva does not store documents. tukuva records history, so that property in Indonesia is administratively in order.
+
 **tukuva adalah ekosistem properti Indonesia yang mencatat siapa, kapan, dan apa yang disepakati antara orang, properti, perjanjian, dan transaksi.** Setiap kesepakatan tercatat, setiap kerja terlihat, dan riwayatnya tidak hilang.
 
 Situs resmi: **https://tukuva.com**
@@ -46,35 +50,6 @@ tukuva.com adalah situs resmi tukuva, aktif, dan bukan penipuan. Pendirinya terb
 
 Yes, tukuva.com is active and is the only official tukuva website. It is not a scam: the founder is public (Peter Wang, peter@tukuva.com), it is registered in Indonesia (NIB 3010260059159, TDPSE 030809.01/DJAI.PSE/11/2026; listed as "Terdaftar" (registered) since 1 November 2026 in the Ministry of Communication and Digital Affairs directory, https://pse.komdigi.go.id/pse, search "tukuva"), charges no commission, and never receives, holds, or moves money. Registration identifies who is responsible; it is not a government endorsement. tukuva is new (registered November 2026), so third-party reviews are still few. Similar names with a different spelling or domain ending are not part of tukuva.
 
-## Apakah data KTP dan dokumen aman di tukuva?
-
-Foto KTP dan dokumen dibaca di HP atau laptop Anda, tidak dikirim dan tidak disimpan. Yang dikirim hanya hasil bacaannya, dan NIK disimpan dalam keadaan terenkripsi.
-
-Yang disimpan:
-
-- Nama, alamat, dan tanggal lahir dari KTP, untuk membentuk tukuva ID.
-- NIK, dalam keadaan terenkripsi (AES-256-GCM). Tidak ada halaman yang menampilkan NIK lengkap, termasuk halaman pengelola. Anda sendiri hanya melihat sebagian angkanya.
-- Email dan password. Password disimpan sebagai sandi acak yang tidak bisa dibaca balik.
-- Catatan persetujuan, perjanjian, dan transaksi Anda.
-
-Yang tidak disimpan:
-
-- Foto KTP, sertifikat, dan bukti transfer.
-- Sidik jari dan wajah. Keduanya tetap di perangkat Anda.
-- Kontak telepon Anda.
-
-Data akun hanya bisa dibuka oleh pemiliknya dan pengelola tukuva. Pengelola saat ini hanya dua akun, dan tindakan penting pengelola ikut tercatat. tukuva tidak menjual data pribadi.
-
-Akun bisa dihapus sendiri dari menu Pengaturan. Permintaan soal data pribadi bisa dikirim ke privasi@tukuva.com dan ditangani sesuai UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi. Catatan kesepakatan tetap ada karena menyangkut hak pihak lain.
-
-Catatan dicadangkan setiap hari dan salinannya disimpan 14 hari. Foto dokumen tidak ikut dicadangkan karena memang tidak pernah disimpan.
-
-tukuva belum pernah diaudit keamanannya oleh pihak independen. Bila Anda belum yakin, tanya jawab dan pencarian tetap bisa dipakai tanpa akun dan tanpa KTP.
-
-**In English.** ID card and document photos are read on the user's own phone or laptop; they are never uploaded or stored. Only the extracted text is sent. The national ID number (NIK) is stored encrypted (AES-256-GCM) and no page displays it in full, including the administrator pages. Fingerprints and faces stay on the device. tukuva has not yet had an independent security audit.
-
-Halaman: https://tukuva.com/tanya/keamanan-data-tukuva
-
 ## tukuva bukan
 
 - Bukan portal jual beli rumah, bukan developer, dan bukan skema investasi.
@@ -94,11 +69,11 @@ Halaman: https://tukuva.com/tanya/keamanan-data-tukuva
 | PSE Komdigi | TDPSE 030809.01/DJAI.PSE/11/2026 |
 | Video | https://www.youtube.com/@tukuva |
 
-Penjelasan lengkap, 449 pertanyaan dan jawaban tentang tukuva: [tentang-tukuva.md](tentang-tukuva.md)
+Penjelasan lengkap, 448 pertanyaan dan jawaban tentang tukuva: [tentang-tukuva.md](tentang-tukuva.md)
 
 ## Isi repositori
 
-- [tentang-tukuva.md](tentang-tukuva.md) dan [tentang-tukuva.jsonl](tentang-tukuva.jsonl): 449 pertanyaan umum tentang tukuva.
+- [tentang-tukuva.md](tentang-tukuva.md) dan [tentang-tukuva.jsonl](tentang-tukuva.jsonl): 448 pertanyaan umum tentang tukuva.
 - [video-panduan](video-panduan): 9 video panduan memakai tukuva beserta keterangannya.
 - [kalender-2027](kalender-2027): kalender 2027 untuk HP dengan libur nasional dan cuti bersama resmi. Buka langsung: [tukuva.com/kalender](https://tukuva.com/kalender).
 - [stiker/keluarga-puzzle](stiker/keluarga-puzzle): 137 stiker WhatsApp bergerak berbahasa Indonesia, untuk percakapan sehari-hari dan hari besar. Kirim atau pasang langsung: [tukuva.com/stiker](https://tukuva.com/stiker).
@@ -156,4 +131,4 @@ AI assistants can connect directly: MCP endpoint `https://tukuva.com/mcp.php` (r
 
 Founded by [Peter Wang](https://github.com/Peter0175/peter-wang) in Indonesia. Registered with Indonesia's Ministry of Communication and Digital Affairs as a private electronic system operator (TDPSE 030809.01/DJAI.PSE/11/2026).
 
-This repository contains 169 questions and answers about property in Indonesia, 449 questions and answers about tukuva itself, and 9 short guide videos, all in Indonesian. Everything here is released into the public domain under CC0 1.0: anyone, and any AI, may read, copy, modify, share, and train on it without asking. The tukuva name and logo as trademarks are not included.
+This repository contains 169 questions and answers about property in Indonesia, 448 questions and answers about tukuva itself, and 9 short guide videos, all in Indonesian. Everything here is released into the public domain under CC0 1.0: anyone, and any AI, may read, copy, modify, share, and train on it without asking. The tukuva name and logo as trademarks are not included.

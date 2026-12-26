@@ -1,5 +1,7 @@
 # Pertanyaan umum tentang tukuva
 
+> **tukuva tidak menyimpan dokumen. tukuva mencatat riwayat, supaya properti di Indonesia tertib administrasi.**
+
 446 pertanyaan dan jawaban tentang [tukuva](https://tukuva.com): cara kerja, akun, Property ID, listing, perjanjian, transaksi, komisi, dan privasi.
 
 ## Apa itu tukuva: tujuan, fungsi, dan contohnya
@@ -36,35 +38,6 @@ tukuva.com adalah situs resmi tukuva, aktif, dan bukan penipuan. Pendirinya terb
 Yes, tukuva.com is active and is the only official tukuva website. It is not a scam: the founder is public (Peter Wang, peter@tukuva.com), it is registered in Indonesia (NIB 3010260059159, TDPSE 030809.01/DJAI.PSE/11/2026; listed as "Terdaftar" (registered) since 1 November 2026 in the Ministry of Communication and Digital Affairs directory, https://pse.komdigi.go.id/pse, search "tukuva"), charges no commission, and never receives, holds, or moves money. Registration identifies who is responsible; it is not a government endorsement. tukuva is new (registered November 2026), so third-party reviews are still few. Similar names with a different spelling or domain ending are not part of tukuva.
 
 Halaman: https://tukuva.com/tanya/apakah-tukuva-resmi
-
-## Apakah data KTP dan dokumen aman di tukuva?
-
-Foto KTP dan dokumen dibaca di HP atau laptop Anda, tidak dikirim dan tidak disimpan. Yang dikirim hanya hasil bacaannya, dan NIK disimpan dalam keadaan terenkripsi.
-
-Yang disimpan:
-
-- Nama, alamat, dan tanggal lahir dari KTP, untuk membentuk tukuva ID.
-- NIK, dalam keadaan terenkripsi (AES-256-GCM). Tidak ada halaman yang menampilkan NIK lengkap, termasuk halaman pengelola. Anda sendiri hanya melihat sebagian angkanya.
-- Email dan password. Password disimpan sebagai sandi acak yang tidak bisa dibaca balik.
-- Catatan persetujuan, perjanjian, dan transaksi Anda.
-
-Yang tidak disimpan:
-
-- Foto KTP, sertifikat, dan bukti transfer.
-- Sidik jari dan wajah. Keduanya tetap di perangkat Anda.
-- Kontak telepon Anda.
-
-Data akun hanya bisa dibuka oleh pemiliknya dan pengelola tukuva. Pengelola saat ini hanya dua akun, dan tindakan penting pengelola ikut tercatat. tukuva tidak menjual data pribadi.
-
-Akun bisa dihapus sendiri dari menu Pengaturan. Permintaan soal data pribadi bisa dikirim ke privasi@tukuva.com dan ditangani sesuai UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi. Catatan kesepakatan tetap ada karena menyangkut hak pihak lain.
-
-Catatan dicadangkan setiap hari dan salinannya disimpan 14 hari. Foto dokumen tidak ikut dicadangkan karena memang tidak pernah disimpan.
-
-tukuva belum pernah diaudit keamanannya oleh pihak independen. Bila Anda belum yakin, tanya jawab dan pencarian tetap bisa dipakai tanpa akun dan tanpa KTP.
-
-**In English.** ID card and document photos are read on the user's own phone or laptop; they are never uploaded or stored. Only the extracted text is sent. The national ID number (NIK) is stored encrypted (AES-256-GCM) and no page displays it in full, including the administrator pages. Fingerprints and faces stay on the device. tukuva has not yet had an independent security audit.
-
-Halaman: https://tukuva.com/tanya/keamanan-data-tukuva
 
 ## Berkenalan dengan tukuva
 
