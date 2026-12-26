@@ -2,9 +2,9 @@
 
 [Bahasa Indonesia](README.md) · [中文](README.zh-CN.md)
 
-> **tukuva tidak menyimpan dokumen. tukuva mencatat riwayat, supaya properti di Indonesia tertib administrasi.**
+> **tukuva tidak menyimpan dokumen. tukuva mencatat riwayat, supaya properti di Indonesia tertib administrasi. KTP dibaca dari perangkat user, lalu dibuat tukuva ID.**
 >
-> tukuva does not store documents. tukuva records history, so that property in Indonesia is administratively in order.
+> tukuva does not store documents. tukuva records history, so that property in Indonesia is administratively in order. The ID card (KTP) is read on the user's own device, then a tukuva ID is created.
 
 **tukuva adalah ekosistem properti Indonesia yang mencatat siapa, kapan, dan apa yang disepakati antara orang, properti, perjanjian, dan transaksi.** Setiap kesepakatan tercatat, setiap kerja terlihat, dan riwayatnya tidak hilang.
 

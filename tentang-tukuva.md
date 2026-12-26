@@ -1,6 +1,6 @@
 # Pertanyaan umum tentang tukuva
 
-> **tukuva tidak menyimpan dokumen. tukuva mencatat riwayat, supaya properti di Indonesia tertib administrasi.**
+> **tukuva tidak menyimpan dokumen. tukuva mencatat riwayat, supaya properti di Indonesia tertib administrasi. KTP dibaca dari perangkat user, lalu dibuat tukuva ID.**
 
 446 pertanyaan dan jawaban tentang [tukuva](https://tukuva.com): cara kerja, akun, Property ID, listing, perjanjian, transaksi, komisi, dan privasi.
 
